@@ -1,0 +1,186 @@
+.welcome-section{
+     background: linear-gradient(135deg, #8A2BE2, pink);
+     background-attachment: fixed;
+     width: 100%;
+     min-height: 100vh;
+}
+
+.welcome-section header{
+     width: 90%;
+     margin: 1% 5%;
+     position: fixed;
+     display: flex;
+     justify-content: space-between;
+     font-size: 20px;
+}
+
+.welcome-section .header-title{
+     color: white;
+}
+
+.welcome-section header .options{
+     display: flex;
+     justify-content: space-between;
+     width: 13%;
+     color: white;
+}
+
+.welcome-section header .options div{
+     width: 70px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     cursor: pointer;
+}
+
+.welcome-section header .options .login-option{
+     background-color: rgb(204, 19, 204);
+     border-radius: 20px;
+}
+
+.welcome-section .title{
+     text-align: center;
+     padding-top: 200px;
+     font-size: 50px;
+     font-weight: bold;
+}
+
+.welcome-section .title .title1{
+     color: white;
+}
+
+.welcome-section .title .title2{
+     color: purple;
+}
+
+.welcome-section .description{
+     width: 50%;
+     margin-left: 25%;
+     margin-top: 2%;
+     text-align: center;
+     font-size: 20px;
+     color: rgb(37, 29, 29);
+}
+
+.welcome-section .create-event-btn{
+     width: 20%;
+     height: 50px;
+     border-radius: 20px;
+     background-color: rgb(190, 29, 190);
+     color: white;
+     font-size: 20px;
+     margin-top: 2%;
+     margin-left: 40%;
+     border: none;
+     outline: none;
+     cursor: pointer;
+     box-shadow: 4px 6px 20px rgb(190, 29, 190);
+}
+
+.welcome-section .properties-title{
+     text-align: center;
+     color: white;
+     font-size: 50px;
+     font-weight: bold;
+     margin-top: 10%;
+}
+
+.welcome-section .properties-title2{
+     color: purple;
+}
+
+.welcome-section .properties-div{
+     width: 90%;
+     margin: 0% 5%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.welcome-section .properties-div .property-box{
+     width: 30%;
+     height: 100px;
+     border-radius: 8px;
+     background-color: #6d0f6daf;
+     color: white;
+     margin: 2% 0;
+}
+
+.welcome-section .properties-div .property-box .image{
+     width: 50px;
+     height: 50px;
+     background-color: pink;
+     border-radius: 8px;
+     margin-top: 10px;
+     margin-left: 10px;
+     margin-right: 10px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     float: left;
+}
+
+.welcome-section .properties-div .property-box .image svg{
+     width: 80%;
+     height: 80%;
+}
+
+.welcome-section .properties-div .property-box .property-details{
+     margin-top: 10px;
+     margin-left: 10px;
+}
+
+.welcome-section .properties-div .property-box .property-details .property-title{
+     font-size: 20px;
+     font-weight: bold;
+}
+
+.welcome-section .properties-div .property-box .property-details .property-information{
+     width: 90%;
+}
+
+
+@media only screen and (width < 540px){
+     .welcome-section header{
+          width: 95%;
+          margin: 1% 2.5%;
+          position: absolute;
+     }
+     
+     .welcome-section header .options{
+          width: 50%;
+     }
+     
+     .welcome-section .title{
+          padding-top: 150px;
+          font-size: 40px;
+     }
+     
+     .welcome-section .description{
+          width: 80%;
+          margin-left: 10%;
+     }
+     
+     .welcome-section .create-event-btn{
+          width: 60%;
+          margin-left: 20%;
+     }
+     
+     .welcome-section .properties-title{
+          text-align: center;
+          color: white;
+          font-size: 40px;
+     }
+     
+     .welcome-section .properties-div{
+          display: block;
+     }
+     
+     .welcome-section .properties-div .property-box{
+          width: 100%;
+     }
+     
+     .welcome-section .properties-div .property-box .property-details .property-information{
+          margin-left: 5%;
+     }
+}

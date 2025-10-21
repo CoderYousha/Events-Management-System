@@ -1,0 +1,127 @@
+.create-event-section header{
+     height: 50px;
+     background-color: purple;
+     padding-left: 15%;
+     display: flex;
+     align-items: center;
+     font-size: 25px;
+     color: white;
+     font-weight: 800;
+}
+
+.create-event-section form{
+     width: 70%;
+     margin-left: 15%;
+     margin-top: 5%;
+     border-radius: 5px;
+     box-shadow: 3px 6px 20px gray;
+}
+
+.create-event-section form .form-title{
+     font-size: 20px;
+     color: rgb(22, 16, 16);
+     font-weight: bold;
+     margin-left: 5%;
+     padding-top: 3%;
+}
+
+.create-event-section form .form-sub-title{
+     color: gray;
+     margin-left: 5%;
+}
+
+.create-event-section form .input-title{
+     font-weight: bold;
+     margin-left: 5%;
+     margin-top: 2%;
+}
+
+.create-event-section form input, .create-event-section form select{
+     width: 90%;
+     height: 30px;
+     margin-left: 5%;
+     border: 1px solid gainsboro;
+     border-radius: 8px;
+     font-size: 20px;
+     color: black;
+     outline: none;
+     text-indent: 2%;
+}
+
+.create-event-section form .inputs-container{
+     width: 90%;
+     display: flex;
+     justify-content: space-between;
+     margin-left: 5%;
+     margin-top: 2%;
+}
+
+.create-event-section form .inputs-container .container{
+     width: 40%;
+}
+
+.create-event-section form .inputs-container .container .input-title{
+     margin: 0;
+}
+
+.create-event-section form .inputs-container .container input, .create-event-section form .inputs-container .container select{
+     margin: 0;
+     width: 100%;
+}
+
+.create-event-section form .create-btn{
+     width: 90%;
+     height: 30px;
+     color: white;
+     margin-left: 5%;
+     font-weight: 800;
+     font-size: 20px;
+     margin-top: 5%;
+     margin-bottom: 5%;
+     background-color: #079407;
+     border: none;
+     outline: none;
+     cursor: pointer;
+}
+
+.create-event-section .btn-container{
+     text-align: center;
+     display: flex;
+     justify-content: center;
+}
+
+.create-event-section .btn-container .back-btn{
+     font-size: 20px;
+     font-weight: 800;
+     margin-top: 5%;
+     cursor: pointer;
+     width: fit-content;
+}
+
+
+@media only screen and (width < 540px){
+     .create-event-section form{
+          width: 95%;
+          margin-left: 2.5%;
+     }
+     
+     .create-event-section form input, .create-event-section form select{
+          width: 95%;
+          height: 50px;
+          margin-left: 2.5%;
+     }
+     
+     .create-event-section form .inputs-container{
+          width: 100%;
+          display: block;
+          margin-left: 0%;
+     }
+     
+     .create-event-section form .inputs-container .container{
+          width: 100%;
+     }
+     
+     .create-event-section form .create-btn{
+          height: 40px;
+     }
+}

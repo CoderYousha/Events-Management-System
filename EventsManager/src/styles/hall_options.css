@@ -1,0 +1,155 @@
+.hall-options-section .title{
+     font-size: 25px;
+     margin: 1% 2%;
+}
+
+.hall-options-section .options-container{
+     width: 80%;
+     margin-left: 10%;
+     margin-top: 2%;
+}
+
+.hall-options-section .options-container .option{
+     width: 40%;
+     height: 150px;
+     box-shadow: 2px 3px 11px gray;
+     float: left;
+     margin-top: 10%;
+     margin-left: 5%;
+     margin-right: 5%;
+}
+
+.hall-options-section .options-container .option .option-title{
+     font-size: 25px;
+     font-weight: 800;
+     text-align: center;
+     margin-top: 5%;
+}
+
+.hall-options-section .options-container .option .btn-container{
+     display: flex;
+     justify-content: space-between;
+     margin-top: 10%;
+}
+
+.hall-options-section .options-container .option .btn-container .btn{
+     width: 40%;
+     height: 40px;
+     border: none;
+     border-radius: 8px;
+     color: white;
+     margin: 0 5%;
+     font-size: 20px;
+     font-weight: 800;
+     cursor: pointer;
+}
+
+.hall-options-section .options-container .option .btn-container .btn-edit{
+     background-color: pink;
+}
+
+.hall-options-section .options-container .option .btn-container .btn-delete{
+     background-color: red;
+}
+
+.hall-options-section .add-btn{
+     width: 50px;
+     height: 50px;
+     border: none;
+     border-radius: 50%;
+     background-color: pink;
+     color: white;
+     font-size: 30px;
+     font-weight: 800;
+     position: fixed;
+     bottom: 5%;
+     right: 5%;
+     cursor: pointer;
+     outline: none;
+}
+
+.hall-options-section .add-option-container{
+     display: none;
+     position: fixed;
+     top: 0;
+     width: 100%;
+     height: 100%;
+     background-color: rgba(255, 192, 203, 0.411);
+}
+
+.hall-options-section .add-option-container form{
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     width: 40%;
+     height: 200px;
+     background-color: white;
+     border-radius: 8px;
+}
+
+.hall-options-section .add-option-container form .input-title{
+     font-size: 20px;
+     font-weight: bold;
+     margin-left: 5%;
+     margin-top: 2%;
+}
+
+.hall-options-section .add-option-container form input{
+     width: 90%;
+     height: 40px;
+     margin-left: 5%;
+     margin-top: 2%;
+     border: 1px solid gainsboro;
+     border-radius: 8px;
+     font-size: 20px;
+     text-indent: 2%;
+     outline: none;
+}
+
+.hall-options-section .add-option-container form .btn-container{
+     width: 90%;
+     margin: 10% 5%;
+     display: flex;
+     justify-content: space-between;
+}
+
+.hall-options-section .add-option-container form .btn-container button{
+     width: 40%;
+     height: 40px;
+     border: none;
+     border-radius: 8px;
+     color: white;
+     font-size: 20px;
+     font-weight: 800;
+     cursor: pointer;
+     outline: none;
+}
+
+.hall-options-section .add-option-container form .btn-container .add{
+     background-color: pink;
+}
+
+.hall-options-section .add-option-container form .btn-container .cancel{
+     background-color: red;
+}
+
+
+@media only screen and (width < 540px){
+     .hall-options-section .options-container{
+          width: 90%;
+          margin-left: 5%;
+     }
+     
+     .hall-options-section .options-container .option{
+          width: 100%;
+          height: 150px;
+          margin-left: 0%;
+          margin-right: 0%;
+     }
+     
+     .hall-options-section .add-option-container form{
+          width: 80%;
+          height: 200px;
+     }
+}

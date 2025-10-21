@@ -1,0 +1,168 @@
+.individual-events-section{
+     max-height: 100vh;
+     min-height: 90vh;
+     overflow-y: scroll;
+     width: 75%;
+     padding-left: 2.5%;
+     padding-top: 2.5%;
+}
+
+.individual-events-section::-webkit-scrollbar{
+     display: none;
+}
+
+.individual-events-section .starting-div{
+     position: relative;
+     width: 99%;
+     height: 150px;
+     float: left;
+     background-image: linear-gradient(to bottom, white, lightgray);
+     box-shadow: 2px 3px 11px gray;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+.individual-events-section .starting-div .title{
+     margin: 0 0 0 2%;
+     color: rgb(37, 37, 37);
+     font-weight: 800;
+}
+
+.individual-events-section .starting-div .sub-title{
+     margin-left: 2%;
+     margin-top: 3%;
+     font-size: 20px;
+     color: rgb(73, 72, 72);
+}
+
+.individual-events-section .starting-div img{
+     position: absolute;
+     right: 0;
+     width: 140px;
+     height: 140px;
+     margin-right: 2%;
+     border-radius: 50%;
+}
+
+.individual-events-section .container{
+     position: relative;
+     width: 45%;
+     height: 200px;
+     box-shadow: 2px 3px 11px gray;
+     float: left;
+     margin-top: 10%;
+     margin-bottom: 2%;
+     margin-left: 2.5%;
+}
+
+.individual-events-section .container .title{
+     margin: 2% 2%;
+     font-size: 30px;
+}
+
+.individual-events-section .container .sub-title{
+     margin: 2% 2%;
+     font-size: 20px;
+}
+
+.individual-events-section .container .description{
+     height: 30px;
+     overflow: hidden;
+}
+
+.individual-events-section .container .btn{
+     width: 35%;
+     height: 40px;
+     border: none;
+     background-color: pink;
+     color: #140f0f;
+     outline: none;
+     font-size: 20px;
+     border-radius: 8px;
+     margin: 5% 2%;
+     cursor: pointer;
+     color: white;
+}
+
+.individual-events-section .container .delete-btn{
+     background-color: red;
+     float: right;
+}
+
+.individual-events-section .container .card-image{
+     position: absolute;
+     width: 190px;
+     height: 190px;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%,-50%);
+     opacity: 0.2;
+     z-index: -1;
+}
+
+.individual-events-section .search-div{
+     width: 90%;
+     height: 50px;
+     margin-left: 5%;
+     margin-top: 2%;
+     float: left;
+}
+
+.individual-events-section .search-div .search-input{
+     width: 100%;
+     height: 45px;
+     border: 1px solid black;
+     border-radius: 8px;
+     text-indent: 2%;
+     outline: none;
+     font-size: 20px;
+}
+
+.individual-events-section .container .users-svg{
+     position: absolute;
+     width: 50px;
+     height: 50px;
+     top: 1%;
+     right: 1%;
+     cursor: pointer;
+}
+
+@media only screen and (width < 540px){
+     .individual-events-section{
+          width: 95%;
+          margin-left: 2.5%;
+          padding-top: 20%;
+     }
+     
+     .individual-events-section .starting-div{
+          width: 100%;
+     }
+     
+     .individual-events-section .starting-div .title{
+          font-size: 25px;
+     }
+     
+     .individual-events-section .starting-div .sub-title{
+          width: 80%;
+     }
+     
+     .individual-events-section .starting-div img{
+          width: 90px;
+          height: 90px;
+     }
+     
+     .individual-events-section .container{
+          width: 95%;
+          height: 230px;
+     }
+     
+     .individual-events-section .container .btn{
+          width: 45%;
+          height: 40px;
+     }
+
+     .individual-events-section .search-div{
+          margin-top: 5%;
+     }
+}

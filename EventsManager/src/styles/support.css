@@ -1,0 +1,130 @@
+.supports-section {
+     max-height: 100vh;
+     min-height: 90vh;
+     overflow-y: scroll;
+     width: 75%;
+     padding-left: 2.5%;
+     padding-top: 2.5%;
+}
+
+.supports-section::-webkit-scrollbar {
+     display: none;
+}
+
+.supports-section .starting-div {
+     position: relative;
+     width: 99%;
+     height: 150px;
+     float: left;
+     background-image: linear-gradient(to bottom, white, lightgray);
+     box-shadow: 2px 3px 11px gray;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+.supports-section .starting-div .title {
+     margin: 0 0 0 2%;
+     color: rgb(37, 37, 37);
+     font-weight: 800;
+}
+
+.supports-section .starting-div .sub-title {
+     margin-left: 2%;
+     margin-top: 3%;
+     font-size: 20px;
+     color: rgb(73, 72, 72);
+}
+
+.supports-section .starting-div img {
+     position: absolute;
+     right: 0;
+     width: 150px;
+     height: 140px;
+     margin-right: 2%;
+}
+
+.supports-section .container{
+     position: relative;
+     width: 45%;
+     height: 150px;
+     box-shadow: 2px 3px 11px gray;
+     float: left;
+     margin-top: 2%;
+     margin-bottom: 3%;
+     margin-left: 2.5%;
+}
+
+.supports-section .container img{
+     float: left;
+     width: 100px;
+     height: 100px;
+     margin: 25px 2%;
+}
+
+.supports-section .container .title{
+     margin: 3% 2%;
+     font-size: 30px;
+}
+
+.supports-section .container .sub-title{
+     margin: 2% 2%;
+     font-size: 20px;
+     font-weight: 800;
+     display: flex;
+}
+
+.supports-section .container .sub-title span{
+     display: block;
+     font-weight: 500;
+     width: 70%;
+     overflow-x: scroll;
+     margin-left: 2%;
+}
+
+.supports-section .container .sub-title span::-webkit-scrollbar{
+     display: none;
+}
+
+
+@media only screen and (width < 540px) {
+     .supports-section {
+          width: 95%;
+          margin-left: 2.5%;
+          padding-top: 20%;
+     }
+
+     .supports-section .starting-div {
+          width: 100%;
+     }
+
+     .supports-section .starting-div .title {
+          font-size: 25px;
+     }
+
+     .supports-section .starting-div .sub-title {
+          width: 80%;
+     }
+
+     .supports-section .starting-div img {
+          width: 90px;
+          height: 90px;
+     }
+
+     .supports-section .container{
+          position: relative;
+          width: 95%;
+          height: 150px;
+          margin-left: 2.5%;
+     }
+     
+     .supports-section .container svg{
+          width: 90px;
+          height: 90px;
+     }
+
+     .supports-section .container .title{
+          margin: 2% 2%;
+          font-size: 20px;
+     }
+}

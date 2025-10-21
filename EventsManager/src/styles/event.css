@@ -1,0 +1,80 @@
+.event-section header{
+     background-color: purple;
+     height: 70px;
+     color: white;
+     font-size: 20px;
+     font-weight: 800;
+     display: flex;
+     align-items: center;
+     padding-left: 2%;
+}
+
+.event-section .event-card{
+     position: relative;
+     width: 30%;
+     height: 500px;
+     margin-left: 35%;
+     margin-top: 2%;
+     background-color: #001c34;
+}
+
+.event-section .event-card .border-1{
+     width: 90%;
+     height: 90%;
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%,-50%);
+     border: 3px solid gold;
+     border-radius: 8px;
+}
+
+.event-section .event-card .border-2{
+     width: 80%;
+     height: 80%;
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%,-50%);
+     border: 3px solid gold;
+     color: white;
+}
+
+.event-section .event-card .border-2 .title{
+     text-align: center;
+     margin-top: 2%;
+}
+
+.event-section .event-card .border-2 .sub-title{
+     margin-top: 2%;
+     margin-left: 2%;
+     font-weight: 700;
+}
+
+.event-section .event-card .border-2 .sub-title span{
+     font-weight: 500;
+}
+
+.event-section .event-card .border-2 .description{
+     margin-left: 2%;
+}
+
+.event-section .event-card .border-2 .options{
+     margin-left: 2%;
+}
+
+.event-section .event-card .border-2 .options .option{
+     float: left;
+     margin: 0 1%;
+}
+
+
+@media only screen and (width < 540px){
+     .event-section .event-card{
+          position: relative;
+          width: 90%;
+          height: 500px;
+          margin-left: 5%;
+          margin-top: 5%;
+     }
+}

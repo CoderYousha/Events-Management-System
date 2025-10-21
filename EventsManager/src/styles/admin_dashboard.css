@@ -1,0 +1,92 @@
+.admin-dashboard-section .starting-div{
+     position: relative;
+     width: 75%;
+     height: 150px;
+     float: left;
+     background-image: linear-gradient(to bottom, white, lightgray);
+     margin-left: 2.5%;
+     margin-top: 2.5%;
+     box-shadow: 2px 3px 11px gray;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+.admin-dashboard-section .starting-div .title{
+     margin: 0 0 0 2%;
+     color: rgb(37, 37, 37);
+     font-weight: 800;
+}
+
+.admin-dashboard-section .starting-div .sub-title{
+     margin-left: 2%;
+     margin-top: 3%;
+     font-size: 20px;
+     color: rgb(73, 72, 72);
+}
+
+.admin-dashboard-section .starting-div img{
+     position: absolute;
+     right: 0;
+     width: 200px;
+     height: 140px;
+}
+
+.admin-dashboard-section .container{
+     width: 36%;
+     height: 150px;
+     box-shadow: 2px 3px 11px gray;
+     float: left;
+     margin-top: 5%;
+     margin-left: 2.5%;
+}
+
+.admin-dashboard-section .container .title{
+     margin: 2% 2%;
+     font-size: 30px;
+}
+
+.admin-dashboard-section .container .sub-title{
+     margin: 2% 2%;
+     font-size: 20px;
+}
+
+.admin-dashboard-section .container .btn{
+     width: 30%;
+     height: 40px;
+     border: none;
+     background-color: gainsboro;
+     color: #140f0f;
+     outline: none;
+     font-size: 20px;
+     border-radius: 8px;
+     margin: 2% 2%;
+     cursor: pointer;
+}
+
+
+@media only screen and (width < 540px){
+     .admin-dashboard-section .starting-div{
+          position: relative;
+          width: 95%;
+          margin-left: 2.5%;
+          margin-top: 20%;
+     }
+     
+     .admin-dashboard-section .starting-div .title{
+          font-size: 25px;
+     }
+     
+     .admin-dashboard-section .container{
+          position: relative;
+          width: 95%;
+          height: 170px;
+     }
+     
+     .admin-dashboard-section .container .btn{
+          position: absolute;
+          bottom: 1%;
+          left: 1%;
+          width: 40%;
+     }
+}

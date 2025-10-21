@@ -1,0 +1,83 @@
+.add-user-section form{
+     width: 60%;
+     margin-left: 20%;
+     margin-top: 3%;
+}
+
+.add-user-section form .login{
+     text-align: center;
+     font-size: 20px;
+     margin-top: 1%;
+     margin-bottom: 1%;
+}
+
+.add-user-section form .inputs-container{
+     width: 100%;
+     display: flex;
+     justify-content: space-between;
+}
+
+.add-user-section form .inputs-container .container{
+     width: 100%;
+}
+
+.add-user-section form .inputs-container .container .input-title, .add-user-section form .input-title{
+     font-weight: bold;
+     margin-top: 3%;
+}
+
+.add-user-section form input{
+     width: 95%;
+     height: 30px;
+     border-radius: 5px;
+     border: 1px solid gainsboro;
+     color: black;
+     outline: none;
+     text-indent: 2%;
+     font-size: 18px;
+}
+
+.add-user-section .inputs-container .container input{
+     width: 100%;
+}
+
+.add-user-section form .create-btn{
+     width: 80%;
+     height: 35px;
+     border: none;
+     margin-left: 10%;
+     margin-top: 5%;
+     font-size: 20px;
+     font-weight: bold;
+     color: white;
+     background-color: rgb(226, 110, 129);
+     outline: none;
+     cursor: pointer;
+}
+
+.add-user-section .btn-container{
+     margin-top: 2%;
+     text-align: center;
+}
+
+.add-user-section .btn-container a{
+     font-size: 20px;
+     font-weight: 800;
+     cursor: pointer;
+}
+
+
+@media only screen and (width < 540px){
+     .add-user-section form{
+          width: 95%;
+          margin-left: 2.5%;
+     }
+     
+     .add-user-section form .inputs-container{
+          display: block;
+     }
+
+     .add-user-section form input{
+          height: 50px;
+     }
+}

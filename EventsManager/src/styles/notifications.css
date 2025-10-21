@@ -1,0 +1,77 @@
+.notifications-section{
+     height: 100vh;
+     overflow-y: scroll;
+     width: 75%;
+     padding-left: 2.5%;
+}
+
+.notifications-section::-webkit-scrollbar{
+     display: none;
+}
+
+.notifications-section .starting-div{
+     margin-top: 2%;
+     position: relative;
+     width: 99%;
+     height: 150px;
+     float: left;
+     background-image: linear-gradient(to bottom, white, lightgray);
+     box-shadow: 2px 3px 11px gray;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     margin-bottom: 5%;
+}
+
+.notifications-section .starting-div .title{
+     margin: 0 0 0 2%;
+     color: rgb(37, 37, 37);
+     font-weight: 800;
+}
+
+.notifications-section .starting-div .sub-title{
+     margin-left: 2%;
+     margin-top: 3%;
+     font-size: 20px;
+     color: rgb(73, 72, 72);
+}
+
+.notifications-section .starting-div img{
+     position: absolute;
+     right: 0;
+     width: 150px;
+     height: 140px;
+     margin-right: 2%;
+}
+
+.notifications-section .notification{
+     width: 98%;
+     height: 50px;
+     display: flex;
+     align-items: center;
+     box-shadow: 2px 3px 11px gray;
+     margin-top: 3%;
+}
+
+.notifications-section .notification svg{
+     width: 40px;
+     height: 40px;
+     margin-left: 2%;    
+}
+
+.notifications-section .notification div{
+     margin-left: 2%;
+}
+
+
+@media only screen and (width < 540px){
+     .notifications-section{
+          width: 95%;
+          margin-left: 2.5%;
+          padding-top: 20%;
+     }
+     
+     .notifications-section .starting-div .title{
+          font-size: 25px;
+     }
+}

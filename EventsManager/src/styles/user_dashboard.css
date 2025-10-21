@@ -1,0 +1,98 @@
+.user-dashboard-section .starting-div{
+     position: relative;
+     width: 75%;
+     height: 150px;
+     float: left;
+     background-image: linear-gradient(to bottom, white, lightgray);
+     margin-left: 2.5%;
+     margin-top: 2.5%;
+     box-shadow: 2px 3px 11px gray;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+.user-dashboard-section .starting-div .title{
+     margin: 0 0 0 2%;
+     color: rgb(37, 37, 37);
+     font-weight: 800;
+}
+
+.user-dashboard-section .starting-div .sub-title{
+     margin-left: 2%;
+     margin-top: 3%;
+     font-size: 20px;
+     color: rgb(73, 72, 72);
+}
+
+.user-dashboard-section .starting-div img{
+     position: absolute;
+     right: 0;
+     width: 200px;
+     height: 140px;
+}
+
+.user-dashboard-section .container{
+     width: 36%;
+     height: 150px;
+     box-shadow: 2px 3px 11px gray;
+     float: left;
+     margin-top: 15%;
+     margin-left: 2.5%;
+}
+
+.user-dashboard-section .container .title{
+     font-size: 30px;
+     margin: 2% 2%;
+}
+
+.user-dashboard-section .container .sub-title{
+     margin: 2% 2%;
+     font-size: 20px;
+}
+
+.user-dashboard-section .container .btn{
+     width: 30%;
+     height: 40px;
+     border: none;
+     background-color: gainsboro;
+     color: #140f0f;
+     outline: none;
+     font-size: 20px;
+     border-radius: 8px;
+     margin: 2% 2%;
+     cursor: pointer;
+}
+
+
+@media only screen and (width < 540px){
+     .user-dashboard-section .starting-div{
+          width: 95%;
+          margin-left: 2.5%;
+          margin-top: 20%;
+     }
+     
+     .user-dashboard-section .starting-div .title{
+          font-size: 25px;
+          width: 80%;
+     }
+     
+     .user-dashboard-section .starting-div .sub-title{
+          width: 80%;
+     }
+     
+     .user-dashboard-section .starting-div img{
+          width: 90px;
+          height: 90px;
+     }
+     
+     .user-dashboard-section .container{
+          width: 95%;
+          height: 170px;
+          margin-left: 2.5%;
+     }
+     
+     .user-dashboard-section .container .btn{
+          width: 45%;
+     }
+}

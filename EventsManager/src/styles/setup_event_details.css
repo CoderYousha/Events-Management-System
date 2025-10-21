@@ -1,0 +1,284 @@
+.setup-event-details-section header{
+     height: 50px;
+     background-color: purple;
+     padding-left: 15%;
+     display: flex;
+     align-items: center;
+     font-size: 25px;
+     color: white;
+     font-weight: 800;
+}
+
+.setup-event-details-section form{
+     width: 70%;
+     margin-left: 15%;
+     margin-top: 5%;
+     border-radius: 5px;
+     box-shadow: 3px 6px 20px gray;
+}
+
+.setup-event-details-section form .form-title{
+     font-size: 20px;
+     color: rgb(22, 16, 16);
+     font-weight: bold;
+     margin-left: 5%;
+     padding-top: 3%;
+}
+
+.setup-event-details-section form .form-sub-title{
+     color: gray;
+     margin-left: 5%;
+}
+
+.setup-event-details-section form .input-title, .setup-event-details-section form .options-title{
+     font-weight: bold;
+     margin-left: 5%;
+     margin-top: 2%;
+}
+
+.setup-event-details-section form input, .setup-event-details-section form select, .setup-event-details-section form textarea{
+     width: 90%;
+     height: 30px;
+     margin-left: 5%;
+     border: 1px solid gainsboro;
+     border-radius: 8px;
+     font-size: 20px;
+     color: black;
+     outline: none;
+     text-indent: 2%;
+}
+
+.setup-event-details-section form textarea{
+     height: 70px;
+}
+
+.setup-event-details-section form .inputs-container .hall-input{
+     border-bottom: 2px solid black;
+     cursor: pointer;
+     font-size: 20px
+}
+
+.setup-event-details-section form .inputs-container{
+     width: 90%;
+     display: flex;
+     justify-content: space-between;
+     margin-left: 5%;
+     margin-top: 2%;
+}
+
+.setup-event-details-section form .inputs-container .container{
+     width: 40%;
+}
+
+.setup-event-details-section form .inputs-container .container .input-title{
+     margin: 0;
+}
+
+.setup-event-details-section form .inputs-container .container input, .setup-event-details-section form .inputs-container .container select{
+     margin: 0;
+     width: 100%;
+}
+
+.setup-event-details-section form .create-btn{
+     width: 90%;
+     height: 30px;
+     color: white;
+     margin-left: 5%;
+     font-weight: 800;
+     font-size: 20px;
+     margin-top: 5%;
+     margin-bottom: 5%;
+     background-color: #079407;
+     outline: none;
+     border: none;
+     cursor: pointer;
+}
+
+.setup-event-details-section .btn-container{
+     text-align: center;
+     display: flex;
+     justify-content: center;
+}
+
+.setup-event-details-section .btn-container .back-btn{
+     font-size: 20px;
+     font-weight: 800;
+     margin-top: 2%;
+     cursor: pointer;
+     width: fit-content;
+}
+
+.setup-event-details-section form .options-container{
+     width: 90%;
+     margin-top: 2%;
+     margin-left: 5%;
+}
+
+.setup-event-details-section form .options-container .option{
+     float: left;
+     width: 10%;
+     margin-left: 3%;
+     display: flex;
+     justify-content: space-between;
+}
+
+.setup-event-details-section form .options-container .option input{
+     width: 20px;
+     height: 20px;
+}
+
+.setup-event-details-section .event-halls-section{
+     position: fixed;
+     top: 0;
+     background-color: white;
+     width: 100% !important;
+     height: 100%;
+     overflow-y: scroll;
+     width: 75%;
+     padding-top: 2.5%;
+     display: none;
+     flex-direction: column;
+     align-items: center;
+}
+
+.setup-event-details-section .event-halls-section::-webkit-scrollbar{
+     display: none;
+}
+
+.setup-event-details-section .event-halls-section .container{
+     position: relative;
+     width: 90%;
+     height: 200px;
+     box-shadow: 2px 3px 11px gray;
+     float: left;
+     margin-top: 2%;
+     margin-bottom: 2%;
+     cursor: pointer;
+     transition: 0.5s ease;
+}
+
+.setup-event-details-section .event-halls-section .container:hover{
+     background-color: rgba(128, 128, 128, 0.671);
+     color: white;
+}
+
+.setup-event-details-section .event-halls-section .container .title{
+     margin: 2% 2%;
+}
+
+.setup-event-details-section .event-halls-section .container .sub-title{
+     margin: 2% 2%;
+     font-size: 20px;
+}
+
+.setup-event-details-section .event-halls-section .container .btn{
+     position: absolute;
+     right: 1%;
+     bottom: 1%;
+     width: 25%;
+     height: 40px;
+     border: none;
+     background-color: pink;
+     color: #140f0f;
+     outline: none;
+     font-size: 20px;
+     border-radius: 8px;
+     margin: 5% 2%;
+     cursor: pointer;
+     color: white;
+}
+
+.setup-event-details-section .event-halls-section .container img{
+     width: 190px;
+     height: 190px;
+     float: left;
+     margin-left: 2%;
+}
+
+.setup-event-details-section .event-halls-section .container .stars-container{
+     display: flex;
+     position: absolute;
+     top: 10%;
+     right: 2%;
+}
+
+.setup-event-details-section .event-halls-section .container .stars-container svg{
+     width: 30px;
+     height: 30px;
+}
+
+.setup-event-details-section .event-halls-section .close-btn{
+     position: fixed;
+     width: fit-content;
+     height: fit-content;
+     top: 1%;
+     right: 1%;
+}
+
+.setup-event-details-section .event-halls-section .close-btn svg{
+     width: 50px;
+     position: fixed;
+     top: 1%;
+     right: 1%;
+     fill: red;
+     cursor: pointer;
+}
+
+
+@media only screen and (width < 540px){
+     .setup-event-details-section form{
+          width: 95%;
+          margin-left: 2.5%;
+     }
+     
+     .setup-event-details-section form input, .setup-event-details-section form select, .setup-event-details-section form textarea{
+          width: 95%;
+          height: 50px;
+          margin-left: 2.5%;
+     }
+     
+     .setup-event-details-section form textarea{
+          height: 70px;
+     }
+     
+     .setup-event-details-section form .inputs-container{
+          width: 100%;
+          display: block;
+          margin-left: 2.5%;
+     }
+     
+     .setup-event-details-section form .inputs-container .container{
+          width: 100%;
+     }
+     
+     .setup-event-details-section form .create-btn{
+          height: 40px;
+     }
+     
+     .setup-event-details-section form .options-container{
+          width: 95%;
+          margin-left: 2.5%;
+     }
+     
+     .setup-event-details-section form .options-container .option{
+          width: 25%;
+     }
+     
+     .setup-event-details-section .event-halls-section .container{
+          width: 95%;
+          height: 140px;
+          margin-top: 20%;
+     }
+     
+     .setup-event-details-section .event-halls-section .container img{
+          width: 90px;
+          height: 90px;
+          float: left;
+          margin-left: 2%;
+     }
+     
+     .setup-event-details-section .event-halls-section .container .stars-container svg{
+          width: 20px;
+          height: 20px;
+     }
+}

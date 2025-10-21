@@ -1,0 +1,192 @@
+.users-section{
+     max-height: 100vh;
+     min-height: 90vh;
+     overflow-y: scroll;
+     width: 75%;
+     padding-left: 2.5%;
+     padding-top: 2.5%;
+}
+
+.users-section::-webkit-scrollbar{
+     display: none;
+}
+
+.users-section .starting-div{
+     position: relative;
+     width: 99%;
+     height: 150px;
+     float: left;
+     background-image: linear-gradient(to bottom, white, lightgray);
+     box-shadow: 2px 3px 11px gray;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+.users-section .starting-div .title{
+     margin: 0 0 0 2%;
+     color: rgb(37, 37, 37);
+     font-weight: 800;
+}
+
+.users-section .starting-div .sub-title{
+     margin-left: 2%;
+     margin-top: 3%;
+     font-size: 20px;
+     color: rgb(73, 72, 72);
+}
+
+.users-section .starting-div img{
+     position: absolute;
+     right: 0;
+     width: 200px;
+     height: 140px;
+}
+
+.users-section .filtering{
+     width: 50%;
+     height: fit-content;
+     margin: 20% 25% 5% 25%;
+     display: flex;
+     justify-content: space-between;
+}
+
+
+.users-section .filtering .filter{
+     font-size: 18px;
+     border-radius: 8px;
+     border: 2px solid blue;
+     color: blue;
+     padding: 1% 2%;
+     cursor: pointer;
+}
+
+.users-section .filtering .filter:first-child{
+     background-color: blue;
+     color: white;
+}
+
+.users-section .container{
+     position: relative;
+     width: 45%;
+     height: 150px;
+     box-shadow: 2px 3px 11px gray;
+     float: left;
+     margin-top: 2%;
+     margin-bottom: 3%;
+     margin-left: 2.5%;
+}
+
+.users-section .container svg{
+     float: left;
+     width: 100px;
+     height: 100px;
+     margin: 25px 2%;
+}
+
+.users-section .container .title{
+     margin: 2% 2%;
+     font-size: 30px;
+}
+
+.users-section .container .sub-title{
+     margin: 2% 2%;
+     font-size: 20px;
+     font-weight: 800;
+     display: flex;
+}
+
+.users-section .container .sub-title span{
+     display: block;
+     font-weight: 500;
+     width: 70%;
+     overflow-x: scroll;
+     margin-left: 2%;
+}
+
+.users-section .container .sub-title span::-webkit-scrollbar{
+     display: none;
+}
+
+.users-section .container .btn{
+     width: 30%;
+     height: 40px;
+     border: none;
+     background-color: pink;
+     color: #140f0f;
+     outline: none;
+     font-size: 18px;
+     border-radius: 8px;
+     margin: 2% 2%;
+     color: white;
+     font-weight: 800;
+     cursor: pointer;
+}
+
+.users-section .container .delete-btn{
+     background-color: red;
+}
+
+.users-section .search-div{
+     width: 90%;
+     height: 50px;
+     margin-left: 5%;
+     margin-top: 2%;
+     float: left;
+}
+
+.users-section .search-div .search-input{
+     width: 100%;
+     height: 45px;
+     border: 1px solid black;
+     border-radius: 8px;
+     text-indent: 2%;
+     outline: none;
+     font-size: 20px;
+}
+
+@media only screen and (width < 540px){
+     .users-section{
+          width: 95%;
+          margin-left: 2.5%;
+          padding-top: 20%;
+     }
+     
+     .users-section .starting-div .title{
+          font-size: 25px;
+     }
+     
+     .users-section .filtering{
+          width: 90%;
+          height: fit-content;
+          margin: 20% 5% 5% 5%;
+          display: flex;
+          justify-content: space-between;
+     }
+     
+     
+     .users-section .filtering .filter{
+          margin-top: 5%;
+     }
+     
+     .users-section .container{
+          position: relative;
+          width: 95%;
+          height: 150px;
+          margin-left: 2.5%;
+     }
+     
+     .users-section .container svg{
+          width: 90px;
+          height: 90px;
+     }
+
+     .users-section .container .title{
+          margin: 2% 2%;
+          font-size: 20px;
+     }
+
+     .users-section .search-div{
+          margin-top: 5%;
+     }
+}

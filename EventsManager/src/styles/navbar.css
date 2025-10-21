@@ -1,0 +1,108 @@
+.nav-bar{
+     background-color: rgb(60, 0, 128);
+     width: 20%;
+     height: 100vh;
+     overflow-y: scroll;
+     float: left;
+}
+
+.nav-bar::-webkit-scrollbar{
+     display: none;
+}
+
+.nav-bar .nav-bar-title{
+     text-align: center;
+     font-size: 30px;
+     font-weight: bold;
+     color: white;
+     padding-top: 10%;
+     padding-bottom: 10%;
+}
+
+.nav-bar .option{
+     width: 90%;
+     height: 50px;
+     margin-left: 5%;
+     display: flex;
+     align-items: center;
+     cursor: pointer;
+     border-radius: 10px;
+     transition: 0.5s ease;
+     margin-top: 5%;
+}
+
+.nav-bar .option:hover{
+     background-color: rgba(128, 128, 128, 0.288);
+}
+
+.nav-bar .active .option{
+     background-color: rgba(128, 128, 128, 0.288);
+}
+
+.nav-bar .option svg{
+     width: 30px;
+     height: 30px;
+     margin-left: 3%;
+}
+
+.nav-bar .option .option-title{
+     color: white;
+     font-size: 18px;
+     font-weight: 800;
+     margin-left: 5%;
+}
+
+.open-menue{
+     display: none;
+}
+
+.close-menue{
+     display: none;
+}
+
+
+@media only screen and (width < 540px){
+     .nav-bar{
+          width: 70%;
+          position: fixed;
+          left: 0;
+          z-index: 100;
+          animation-duration: 0.3s;
+          animation-timing-function: ease;
+     }
+
+     .open-menue{
+          display: block;
+          width: 30px;
+          height: 30px;
+          position: fixed;
+          left: 8%;
+          top: 3%;
+          z-index: 50;
+     }
+
+     .close-menue{
+          display: block;
+          width: 30px;
+          height: 30px;
+          position: absolute;
+          left: 5%;
+          top: 1%;
+          z-index: 50;
+     }
+}
+
+@keyframes open-navbar{
+     from{
+          left: -70%;
+     }to{
+          left: 0%;
+     }
+}
+@keyframes close-navbar{
+     from{
+          left: -0%;
+     }to{
+          left: -70%;
+     }
+}
